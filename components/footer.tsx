@@ -4,7 +4,7 @@ import { Mail, Phone, MapPin, Facebook, Instagram, Twitter } from "lucide-react"
 export default function Footer() {
   return (
     <footer>
-      {/* Upper section with three columns */}
+      {/* Upper section with four columns */}
       <div className="bg-gray-900 text-white">
         <div className="container mx-auto px-4 py-12">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
@@ -80,6 +80,13 @@ export default function Footer() {
                     Contact
                   </Link>
                 </li>
+              </ul>
+            </div>
+
+            {/* Other Links and Social Media */}
+            <div>
+              <h3 className="text-xl font-semibold mb-4">Other Links</h3>
+              <ul className="space-y-2">
                 <li>
                   <Link href="/TermsAndConditions" className="hover:text-[#FB541C] transition-colors">
                     Terms and Conditions
@@ -96,54 +103,39 @@ export default function Footer() {
                   </Link>
                 </li>
               </ul>
-            </div>
 
-            {/* Social Media & Embedded Facebook Post */}
-            <div>
-              <h3 className="text-xl font-semibold mb-4">Follow Us</h3>
-              <div className="flex space-x-4">
-                <a
-                  href="https://facebook.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-[#FB541C] transition-colors"
-                  aria-label="Facebook"
-                >
-                  <Facebook size={24} />
-                </a>
-                <a
-                  href="https://instagram.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-[#FB541C] transition-colors"
-                  aria-label="Instagram"
-                >
-                  <Instagram size={24} />
-                </a>
-                <a
-                  href="https://twitter.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-[#FB541C] transition-colors"
-                  aria-label="Twitter"
-                >
-                  <Twitter size={24} />
-                </a>
-              </div>
-
-              {/* Embedded Facebook Post */}
-              <div className="mt-6 flex overflow-hidden">
-                <iframe 
-                  src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRajendrakhanalguru%2Fposts%2Fpfbid02VYwFc9eNWaVsRawnifKb27bMvrYR5jBwWsC7gdMndacGgBCiYKtqfaGHqgi8PMuPl&show_text=true&width=100%" 
-                  width="75%" 
-                  height="100" 
-                  className="rounded-lg shadow-lg"
-                  style={{ maxWidth: "100%", border: "none" }} 
-                  scrolling="no" 
-                  frameBorder="0" 
-                  allowFullScreen={true} 
-                  allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
-                </iframe>
+              {/* Social Media Links */}
+              <div className="mt-8">
+                <h4 className="text-lg font-semibold mb-3">Follow Us:</h4>
+                <div className="flex space-x-4">
+                  <a
+                    href="https://facebook.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-[#FB541C] transition-colors"
+                    aria-label="Facebook"
+                  >
+                    <Facebook size={24} />
+                  </a>
+                  <a
+                    href="https://instagram.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-[#FB541C] transition-colors"
+                    aria-label="Instagram"
+                  >
+                    <Instagram size={24} />
+                  </a>
+                  <a
+                    href="https://twitter.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-[#FB541C] transition-colors"
+                    aria-label="Twitter"
+                  >
+                    <Twitter size={24} />
+                  </a>
+                </div>
               </div>
             </div>
           </div>

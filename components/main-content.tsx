@@ -110,12 +110,15 @@ export default function MainContent() {
 
         {/* CTA Button */}
         <div className="absolute left-1/2 bottom-12 -translate-x-1/2 z-10">
-          <Link
-            href="/appointment"
-            className="bg-[#FB541C] hover:bg-[#e64a19] text-white font-bold py-3 px-4 rounded-full shadow-lg transition-transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-[#FB541C] focus:ring-opacity-50"
-          >
-            Book an Appointment
-          </Link>
+        <div className="max-w-[350px] w-full">
+  <Link
+    href="/appointment"
+    className="block text-center bg-[#FB541C] hover:bg-[#e64a19] text-white font-bold py-2 px-4 rounded-full shadow-lg transition-transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-[#FB541C] focus:ring-opacity-50"
+  >
+    Book an Appointment
+  </Link>
+</div>
+
         </div>
       </div>
     </section>

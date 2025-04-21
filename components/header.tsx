@@ -39,17 +39,17 @@ export default function Header() {
   // Handle scroll effect
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 10)
+      // setIsScrolled(window.scrollY > 10)
     }
 
     window.addEventListener("scroll", handleScroll)
-    return () => window.removeEventListener("scroll", handleScroll)
+    // return () => window.removeEventListener("scroll", handleScroll)
   }, [])
 
   // Google Translate API Setup
   useEffect(() => {
     const script = document.createElement("script")
-    script.src = "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"
+    // script.src = "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"
     script.async = true
     document.body.appendChild(script)
 
@@ -61,7 +61,7 @@ export default function Header() {
         )
 
         // Delay just a bit to ensure the DOM elements are fully available
-        setTimeout(() => setIsTranslateReady(true), 500)
+        // setTimeout(() => setIsTranslateReady(true), 500)
       }
     }
   }, [])
@@ -72,12 +72,12 @@ export default function Header() {
     setLanguage(lang)
 
     // Wait until the Google Translate widget is ready
-    if (!isTranslateReady) return
+    // if (!isTranslateReady) return
 
     const selectField = document.querySelector<HTMLSelectElement>(".goog-te-combo")
     if (selectField) {
-      selectField.value = lang
-      selectField.dispatchEvent(new Event("change"))
+      // selectField.value = lang
+      // selectField.dispatchEvent(new Event("change"))
     }
   }
 
@@ -122,7 +122,7 @@ export default function Header() {
                     href={item.href}
                     className={`block py-2 px-3 text-white font-medium transition-all duration-300 
               hover:bg-white hover:text-[#C04500] rounded-md
-              relative group overflow-hidden ${item.href === "/ServiceNepal" ? "bg-[#A03A00] px-4 py-3" : ""  
+              relative group overflow-hidden ${item.href === "/ServiceNepal" ? "bg-[#2563EB] px-4 py-3" : ""  
                       }`}
                     >
                     <span className="relative z-10">{item.label}</span>
@@ -135,6 +135,7 @@ export default function Header() {
 
           <div className="flex items-center space-x-4 ml-auto">
             {/* Language Toggle Buttons with flags */}
+            {/*
             <div className="flex items-center space-x-2 bg-[#ffffff20] backdrop-blur-sm px-2 py-1 rounded-full">
               <p className="text-white text-sm font-medium hidden sm:block">Language:</p>
               <button
@@ -156,7 +157,7 @@ export default function Header() {
                   <Image src="/nepal-flag.png" alt="Nepali" fill className="object-cover rounded-sm" />
                 </div>
               </button>
-            </div>
+            </div> */}
 
             {/* Mobile Menu Button with animation */}
             <button
@@ -188,7 +189,7 @@ export default function Header() {
                   href={item.href}
                   className={`block py-2 px-4 text-white font-medium transition-all duration-300 
                   hover:bg-white hover:text-[#C04500] rounded-md ${
-                    item.href === "/ServiceNepal" ? "bg-[#A03A00] px-4 py-3" : ""
+                    item.href === "/ServiceNepal" ? "bg-[#2563EB] px-4 py-3" : ""
                   }`}
                   onClick={() => setIsMenuOpen(false)}
                   >

@@ -513,9 +513,9 @@ export default function AstrologerBooking() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-red-950 via-red-900 to-red-950 text-white p-4 pb-20 flex items-center justify-center">
       {/* Transparent overlay for popup effect */}
-      <div
+      {/* <div
         className={`fixed inset-0  transition-opacity duration-300 ${showPopup ? "opacity-100" : "opacity-0"}`}
-      />
+      /> */}
 
       {/* Popup container */}
       <div
