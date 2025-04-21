@@ -2163,12 +2163,13 @@ For a detailed consultation with our astrologer, please contact us to schedule y
             </p>
           </div>
                 {/*Change from here */}
-              <Accordion type="single" collapsible className="w-full">
+                <Accordion type="single" collapsible className="w-full px-3" // px-3 = 0.75rem left and right padding
+>
             <AccordionItem value="item-1">
-              <AccordionTrigger className="text-[#C13E10] hover:text-[#A32F00]">
+              <AccordionTrigger className="text-[#C13E10] hover:text-[#A32F00] text-justify">
                 What is Kundali Milan?
               </AccordionTrigger>
-              <AccordionContent className="text-gray-600">
+              <AccordionContent className="text-gray-600 text-justify">
                 Kundali Milan is a traditional Vedic astrology practice used to determine compatibility between
                 potential marriage partners. It analyzes the positions of stars and planets at the time of birth to
                 assess compatibility across 8 different parameters (Ashtakoot), with a total of 36 points.
@@ -2176,10 +2177,10 @@ For a detailed consultation with our astrologer, please contact us to schedule y
             </AccordionItem>
 
             <AccordionItem value="item-2">
-              <AccordionTrigger className="text-[#C13E10] hover:text-[#A32F00]">
+              <AccordionTrigger className="text-[#C13E10] hover:text-[#A32F00] text-justify">
                 How accurate is Kundali Milan?
               </AccordionTrigger>
-              <AccordionContent className="text-gray-600">
+              <AccordionContent className="text-gray-600 text-justify">
                 The accuracy of Kundali Milan depends on the precision of birth details provided. With accurate birth
                 date, time, and place information, Kundali Milan can provide valuable insights into potential
                 compatibility challenges and strengths. However, it should be considered as one of many factors in
@@ -2188,10 +2189,10 @@ For a detailed consultation with our astrologer, please contact us to schedule y
             </AccordionItem>
 
             <AccordionItem value="item-3">
-              <AccordionTrigger className="text-[#C13E10] hover:text-[#A32F00]">
+              <AccordionTrigger className="text-[#C13E10] hover:text-[#A32F00] text-justify">
                 What is a good match percentage in Kundali Milan?
               </AccordionTrigger>
-              <AccordionContent className="text-gray-600">
+              <AccordionContent className="text-gray-600 text-justify">
                 In traditional Vedic astrology, a score of 18 or more out of 36 points (50% or higher) is generally
                 considered acceptable for marriage. Scores above 24 points (67%) indicate good compatibility, while
                 scores above 30 points (83%) suggest excellent compatibility. However, specific factors like Nadi dosha
@@ -2200,10 +2201,10 @@ For a detailed consultation with our astrologer, please contact us to schedule y
             </AccordionItem>
 
             <AccordionItem value="item-4">
-              <AccordionTrigger className="text-[#C13E10] hover:text-[#A32F00]">
+              <AccordionTrigger className="text-[#C13E10] hover:text-[#A32F00] text-justify">
                 What are the 8 Kootas (parameters) in Ashtakoot Milan?
               </AccordionTrigger>
-              <AccordionContent className="text-gray-600">
+              <AccordionContent className="text-gray-600 text-justify">
                 The 8 parameters (Kootas) in Ashtakoot Milan are: Varna (1 point, social compatibility), Vashya (2
                 points, dominance), Tara (3 points, prosperity), Yoni (4 points, sexual compatibility), Graha Maitri (5
                 points, planetary harmony), Gana (6 points, temperament), Bhakoot (7 points, family harmony), and Nadi
@@ -2212,10 +2213,10 @@ For a detailed consultation with our astrologer, please contact us to schedule y
             </AccordionItem>
 
             <AccordionItem value="item-5">
-              <AccordionTrigger className="text-[#C13E10] hover:text-[#A32F00]">
+              <AccordionTrigger className="text-[#C13E10] hover:text-[#A32F00] text-justify">
                 How does AI enhance the Kundali Milan results?
               </AccordionTrigger>
-              <AccordionContent className="text-gray-600">
+              <AccordionContent className="text-gray-600 text-justify">
                 Our AI algorithms enhance traditional Vedic astrology calculations by analyzing additional factors like
                 name compatibility, planetary strengths, and historical marriage data. The machine learning model has
                 been trained on thousands of successful marriages to identify subtle patterns that traditional methods
@@ -2224,10 +2225,10 @@ For a detailed consultation with our astrologer, please contact us to schedule y
             </AccordionItem>
 
             <AccordionItem value="item-6">
-              <AccordionTrigger className="text-[#C13E10] hover:text-[#A32F00]">
+              <AccordionTrigger className="text-[#C13E10] hover:text-[#A32F00] text-justify">
                 Are there remedies for low compatibility scores?
               </AccordionTrigger>
-              <AccordionContent className="text-gray-600">
+              <AccordionContent className="text-gray-600 text-justify">
                 Yes, Vedic astrology offers various remedies (upayas) for addressing compatibility challenges identified
                 in Kundali Milan. These may include wearing specific gemstones, performing certain rituals or pujas,
                 reciting mantras, or making lifestyle adjustments. For personalized remedies, it's recommended to
