@@ -15,7 +15,7 @@ export default function Footer() {
                 <li className="flex items-start">
                   <Mail className="h-5 w-5 mr-3 mt-0.5 text-[#FB541C]" />
                   <a href="mailto:contact@company.com" className="hover:text-[#FB541C] transition-colors">
-                    contact@company.com
+                    info@hinduculturecenter.com
                   </a>
                 </li>
                 <li className="flex items-start">
@@ -27,13 +27,12 @@ export default function Footer() {
                 <li className="flex items-start">
                   <Phone className="h-5 w-5 mr-3 mt-0.5 text-[#FB541C]" />
                   <a href="tel:+18045647610" className="hover:text-[#FB541C] transition-colors">
-                    +977 9876543210
-                  </a>
+                    +977 9745432650              </a>
                 </li>
                 <li className="flex items-start">
                   <Phone className="h-5 w-5 mr-3 mt-0.5 text-[#FB541C]" />
                   <a href="tel:+18045647610" className="hover:text-[#FB541C] transition-colors">
-                    +91 9876543210
+                    +91 9891674703
                   </a>
                 </li>
               </ul>
@@ -45,11 +44,11 @@ export default function Footer() {
               <div className="flex items-start">
                 <MapPin className="h-5 w-5 mr-3 mt-0.5 text-[#FB541C]" />
                 <address className="not-italic">
-                  123 Business Street
+                  1330 April way,
                   <br />
-                  Suite 100
+                  Herndon
                   <br />
-                  New York, NY 10001
+                    VA, 20170
                   <br />
                   United States
                 </address>

@@ -7,18 +7,26 @@ import { ChevronLeft, ChevronRight } from "lucide-react"
 
 const carouselImages = [
   {
-    src: "ganesh.jpg",
-    alt: "Carousel Image 1",
+    src: "HCC_ganesh1.jpg",
+    alt: "Hindu culture center",
   },
   {
-    src: "shiva.jpg",
-    alt: "Carousel Image 2",
+    src: "HCC_ganesh2.jpg",
+    alt: "Astrology Service",
   },
   {
-    src: "HCC_bg_3.jpg",
-    alt: "Carousel Image 3",
+    src: "HCC_shiva1.jpg",
+    alt: "Vastu Service",
   },
-]
+  {
+    src: "HCC_shiva2.jpg",
+    alt: "priest service",
+  },
+
+  {
+    src: "HCC_shiva3.jpg",
+    alt: "Pooja products",
+  }]
 
 export default function MainContent() {
   const [currentSlide, setCurrentSlide] = useState(0)

@@ -42,16 +42,32 @@ export default function AboutUs() {
               </div>
               <div className="md:w-2/3">
                 <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-6 text-[#FF9933] font-['Montserrat',sans-serif] leading-tight">
-                  Our AI Astrology Platform
+                  About Us
                 </h2>
-                <p className="text-lg md:text-xl mb-6 text-gray-700 leading-relaxed">
-                  At Hindu Cultural Center, we blend ancient Vedic wisdom with cutting-edge artificial intelligence to
-                  provide accurate and personalized astrological guidance. Our platform honors the rich traditions of
-                  Hindu astrology while making these insights accessible to everyone through modern technology.
-                </p>
-                <p className="text-lg md:text-xl text-gray-700 leading-relaxed">
-                  Founded in 2010, our center has been a beacon of spiritual and cultural enlightenment, serving
-                  thousands of seekers on their journey to self-discovery and cosmic understanding.
+                <p className="text-lg md:text-justify mb-6 text-gray-700 leading-relaxed">
+                Hindu Cultural Center can provide the Hindu Priest (Nepali, indian, Bangali ) and services for all Religious worship and events (Wedding, Bratabandha, Mundon, Pashni, Namkaran etc)
+Our Hindu Cultural Center Address is 1330 April way, Herndon VA 20170 USA. While you make a call for any kind of pooja, Pitri karya or ceremony, we can choose the residential priest from your states. Our main Priest is RAJENDRA KHANAL- KHANAL GURU (Bachelor of Astrology from Nepal Sanskrit University in Nepal) is the resident priest in Washington DC, USA. Who is the expert in the Hindu pooja, Rituals, and Traditions. He has a Virginia Wedding Registration license from 2012, so he can provide Marriage Registration certificate after your Wedding ceremony. He speaks fluently Nepali, English, Sanskrit and Hindi. Before Coming to the USA he was an Astrology student in Nepal Sanskrit University in Kathmandu and he was doing the same Religious worked in there from 2001. He has organized many conferences and religious and cultural ceremony and events from 2001. After 2007, He is doing the best worship and helping to Nepali and Indian, and other community in USA.
+For all types of pooja-Archana, Abhishek, Marriages, Havans, and sanskars(culture), making and analyzing Cheena(Janma Kundali), Horoscopes and Vastu-Shastra, all Karma Kanda Sanskars, Vedic Pooja, Hawan, Yagya, and Astrological advise too.
+HOROSCOPE – Astrological services (Luck power, Home, money, love, health, marriage, relationship, works, business, education, family and more problems and salves). For Astrological Appointment fee is minimum $25/Hour Other services Appointment fee is free. 
+All kind of Vedic pooja – Nava Graha pooja, Satyanarayan Pooja, Rudri(Shiva Pooja), Namakaran, Pashni, Brata-Bandha(Mundan), Marriage-wedding Ceremony, Griha-prabesh, Vastu-Ghar pooja, Vedic Havan, Path etc).
+5. We have today more then  200k peoples are follower, so are you going to follow the HCC? If you are following us you can go this link and free subscribe in our website.
+If you want to become a Life member for HCC please go with this link and pay the amount of membership fee and become a life member.
+What is benefit for life member ?
+Ans : First of all you get a lot of knowledge from this website, and you cultural events  and festival notification and get the NAG picture for every year.
+What is the requirement for Life member for HCC?
+Why we need to choose for Hcc priest in USA for all state ?
+Answer 1. There are professional priest work full time and part timer. Honest with work ethic
+Ans 2. Time table manage ( Schedule manage)
+Time is very important for everybody. If you are not manage the time its too longer for any events. So we need to time manage for all events thats very important.
+Ans 3. Cost manage
+for example if you have a wedding ceremony plan you need to have a budget, so how much you can contribute for each part like camera person, videography, decoration, priest cost, licensing cost, pre-wedding cost, pooja materials cost and food manage, Reception party cost. Everything you can get advise from our HCC priest.
+Ans 4- they are all educated person sanskrit pronounsation and fully  characterized.
+So thats the reason we can choose HCC Priest for everything in all religious ceremony in USA.
+Who is the professional Nepali priest in USA ? Nepali Guru ?
+Rajendra Khanal
+Who is the professional Hindu Priest  or Hindu Guru in USA DC area ? Rajendra Khanal
+HCC priest is the Professional priest like Rajendra khanal.
+
                 </p>
               </div>
             </div>
@@ -77,7 +93,7 @@ export default function AboutUs() {
                 </p>
                 <ul className="space-y-3">
                   {[
-                    "Authentic Vedic astrological readings powered by AI",
+                    "Authentic Vedic astrological readings by experienced Astrologers",
                     "Personalized guidance for important life decisions",
                     "Educational resources on Hindu astrology and spiritual practices",
                     "Community events connecting seekers with experienced astrologers",
@@ -161,10 +177,10 @@ export default function AboutUs() {
             </p>
             <div className="max-w-md mx-auto bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-orange-100 mb-10">
               <address className="not-italic text-center text-gray-700 space-y-2">
-                <p className="font-medium text-lg">123 Spiritual Path</p>
-                <p>Harmony City, HC 12345</p>
-                <p>Phone: (555) 123-4567</p>
-                <p>Email: info@hinduculturalcenter.org</p>
+                <p className="font-medium text-lg">Hindu Cultural Center</p>
+                <p>Herndon, VA, 20170 USA</p>
+                <p>Phone: +1 (804) 5647610</p>
+                <p>Email: info@hinduculturalcenter.com</p>
               </address>
             </div>
             <div className="text-center">

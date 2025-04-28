@@ -14,7 +14,7 @@ const services = [
     description:
       "Our MJS service provides comprehensive solutions tailored to your specific needs. We combine expertise with innovation to deliver exceptional results.",
     image: "/placeholder.svg?height=300&width=400",
-    link: "https://www.merojivansathi.com"
+    link: "/matrimony"
   },
   {
     id: 2,
@@ -125,21 +125,15 @@ export default function AboutServices() {
                 width={400}
                 height={300}
                 className=" h-auto rounded-lg shadow-md"
-                style={{height:"50%"}}
+                style={{ height: "50%" }}
               />
             </div>
 
-            <p className="text-gray-600 leading-relaxed" style={{textAlign:"justify"}}>
-              We are a dedicated team of professionals committed to providing exceptional services to our clients. With
-              years of experience in the industry, we have developed a deep understanding of our clients' needs and how
-              to meet them effectively. Our mission is to deliver innovative solutions that help our clients achieve
-              their goals and overcome challenges.
-            </p>
+            <p className="text-gray-600 leading-relaxed" style={{ textAlign: "justify" }}>
+              We are the bridge that connects Indian and Nepali communities worldwide with Vedic astrology (Jyotish) and Hindu culture. With our services—Astro Jyotish readings, Kundali Matching, Vastu consultation, Priest Services, and duly certified Wedding Certificates (DC, VA, MD)—you can face life's problems with confidence in your cultural heritage. Aside from that, we deal with original Pooja products, astro products (rudraksha, gemstones*), and wedding requirements. By joining hands with the cream of the crop, maybe Nepalese and Indian astrologers, we bring a blend of age-old wisdom and contemporariness to your life with live consultations and worldwide shipping. Our service is a service that goes way beyond; we are the ones who preserve alive in the diaspora generation, the very roots and strengthening the religious growth and communal relations among them, with compassion and faith.
 
-            <p className="text-gray-600 leading-relaxed pb-8" style={{textAlign:"justify"}}>
-              We pride ourselves on our attention to detail, commitment to quality, and customer-centric approach. Our
-              team works tirelessly to ensure that every project is completed to the highest standards and exceeds our
-              clients' expectations.
+              <br/>֍ ֍ ֍
+              सर्वे भवन्तु सुखिनःम֍ ֍ ֍
             </p>
           </div>
 
@@ -154,7 +148,7 @@ export default function AboutServices() {
                 {visibleServices.map((service) => (
                   <div
                     key={service.id}
-                    className="w-full flex-shrink-0 bg-white rounded-lg shadow-md p-6 cursor-pointer hover:bg-[#FB541C] hover:text-white transition-all"
+                    className="w-full flex-shrink-0 bg-white rounded-lg shadow-md p-6 cursor-pointer bg-[#C13E100D] hover:bg-[#FB541C] hover:text-white transition-all"
                     onClick={() => openPopup(service.id)}
                   >
                     <h3 className="text-xl font-semibold text-gray-800 mb-2 group-hover:text-white">{service.title}</h3>
@@ -187,9 +181,8 @@ export default function AboutServices() {
                   <button
                     key={index}
                     onClick={() => setCurrentServiceIndex(index)}
-                    className={`w-2 h-2 rounded-full transition-colors ${
-                      index === currentServiceIndex ? "bg-[#FB541C]" : "bg-gray-300"
-                    }`}
+                    className={`w-2 h-2 rounded-full transition-colors ${index === currentServiceIndex ? "bg-[#FB541C]" : "bg-gray-300"
+                      }`}
                     aria-label={`Go to service ${index + 1}`}
                   />
                 ))}
@@ -215,7 +208,7 @@ export default function AboutServices() {
           </div>
         </div>
       </div>
-      
+
 
       {/* Service Popup */}
       {activePopup !== null && (
@@ -255,7 +248,7 @@ export default function AboutServices() {
           </div>
         </div>
 
-        
+
       )}
     </section>
 

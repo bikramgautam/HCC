@@ -46,6 +46,29 @@ interface Review {
 }
 
 export default function AstrologerBooking() {
+  // Replace with an array of objects containing both name and price
+  const poojaTypes = [
+    { name: "Ganesh Pooja", price: 151 },
+    { name: "Satyanarayan Pooja path and katha", price: 195 },
+    { name: "Rudri pooja and Path katha", price: 195 },
+    { name: "Navagraha Shanti pooja", price: 195 },
+    { name: "Vastu / Griha Pravesh pooja", price: 195 },
+    { name: "Janmotsab / Ashtachiranjibi pooja", price: 195 },
+    { name: "Sharddha / Pitrikarya", price: 195 },
+    { name: "Eakaha pooja path / Saptaha", price: 251 },
+    { name: "Laksha Barti pooja katha", price: 251 },
+    { name: "Jap, pooja patha etc", price: 195 },
+    { name: "Namakaran / Nwaran", price: 195 },
+    { name: "Pashni / Anna Prashan", price: 195 },
+    { name: "Chhewar / Chuda / Mundan", price: 195 },
+    { name: "Gunyu Choli / Bashravaran", price: 195 },
+    { name: "Bel Bibaha", price: 195 },
+    { name: "Bratabandha (Chuda Upanayan Vedarambha samavartan)", price: 251 },
+    { name: "Bibaha / wedding ceremony", price: 251 },
+    { name: "Engagement / Janai Supari", price: 195 },
+    { name: "Purvanga / Nandimukhi", price: 195 },
+  ]
+
   // Set default date to today
   const today = new Date()
   const [date, setDate] = useState<Date | undefined>(today)
@@ -90,6 +113,7 @@ export default function AstrologerBooking() {
 
   const [userName, setUserName] = useState("")
   const [userPhone, setUserPhone] = useState("")
+  const [selectedPoojaType, setSelectedPoojaType] = useState("")
 
   // Show popup with a slight delay for effect
   useEffect(() => {
@@ -113,238 +137,238 @@ export default function AstrologerBooking() {
       specialty: "Vedic Astrologer",
       rating: 4.9,
       reviews: 127,
-      image: "/placeholder.svg?height=300&width=300",
+      image: "/Astro Guru.jpg?height=300&width=300",
       availability: "Available today",
-      education: "PhD in Vedic Astrology, Banaras Hindu University",
-      location: "Kathmandu, Nepal",
+      education: "Masters in Vedic Astrology, Banaras Hindu University",
+      location: "Virginia, USA",
       experience: "15+ years in Vedic astrology and horoscope analysis",
     },
     {
       id: 2,
       name: "Basudev Marasini",
-      specialty: "Vedic Astrology",
+      specialty: "Vedic Astrologer ",
       rating: 4.8,
       reviews: 93,
-      image: "/placeholder.svg?height=300&width=300",
+      image: "/Basudev Astro Guru.jpg?height=300&width=300",
       availability: "Available tomorrow",
-      education: "Master's in Sanskrit and Jyotish",
-      location: "Pokhara, Nepal",
-      experience: "12 years specializing in marriage compatibility",
+      education: "Master's in Astrology",
+      location: "Butwal, Nepal",
+      experience: "15 years specializing in Karma Kanda and Jyotish",
     },
     {
       id: 3,
-      name: "Govind Guru",
+      name: "Aananda Luitel",
       specialty: "Horoscope & Predictions",
       rating: 4.7,
       reviews: 85,
       image: "/placeholder.svg?height=300&width=300",
       availability: "Available today",
       education: "Traditional Gurukul Training in Jyotish Shastra",
-      location: "Bhaktapur, Nepal",
+      location: "Chantilly, VA, USA",
       experience: "20+ years in predictive astrology",
     },
     {
       id: 4,
-      name: "Anand Sharma",
+      name: "Arun Bhattarai",
       specialty: "Palmistry & Face Reading",
       rating: 4.9,
       reviews: 112,
       image: "/placeholder.svg?height=300&width=300",
       availability: "Available today",
       education: "Specialized in Hasta Rekha Shastra",
-      location: "Lalitpur, Nepal",
+      location: "Gainsville, VA, USA ",
       experience: "18 years in palmistry and face reading",
     },
     {
       id: 5,
-      name: "Deepak Joshi",
-      specialty: "Numerology",
+      name: "Basav Rajopadhya",
+      specialty: "Newar Priest",
       rating: 4.6,
       reviews: 78,
       image: "/placeholder.svg?height=300&width=300",
       availability: "Available tomorrow",
       education: "Certified Numerologist",
-      location: "Biratnagar, Nepal",
+      location: "Dallas, Texas, USA",
       experience: "10 years in numerological analysis",
     },
     {
       id: 6,
-      name: "Sarita Adhikari",
-      specialty: "Tarot Reading",
+      name: "Basudev Ghimire",
+      specialty: "Vedic Astrologer",
       rating: 4.8,
       reviews: 95,
       image: "/placeholder.svg?height=300&width=300",
       availability: "Available today",
       education: "Certified Tarot Master",
-      location: "Chitwan, Nepal",
+      location: "California, CA, USA",
       experience: "8 years in tarot and spiritual guidance",
     },
     {
       id: 7,
-      name: "Mohan Bhattarai",
+      name: "Bhim Regmi",
       specialty: "Vastu Shastra",
       rating: 4.7,
       reviews: 88,
       image: "/placeholder.svg?height=300&width=300",
       availability: "Available tomorrow",
       education: "Diploma in Vastu Shastra",
-      location: "Dharan, Nepal",
+      location: "Manassas, VA, USA",
       experience: "14 years in home and office Vastu consultation",
     },
     {
       id: 8,
-      name: "Kamala Poudel",
-      specialty: "Lal Kitab",
+      name: "Bhimraj Koirala ",
+      specialty: "Vedic Astrologer",
       rating: 4.9,
       reviews: 105,
       image: "/placeholder.svg?height=300&width=300",
       availability: "Available today",
-      education: "Expert in Lal Kitab remedies",
-      location: "Butwal, Nepal",
-      experience: "16 years in Lal Kitab and remedial astrology",
+      education: "Expert in vedic astrology",
+      location: "Manassas, VA, USA",
+      experience: "16 years in astrology",
     },
     {
       id: 9,
-      name: "Hari Prasad",
+      name: "Bikram Pandit",
       specialty: "KP Astrology",
       rating: 4.8,
       reviews: 92,
       image: "/placeholder.svg?height=300&width=300",
       availability: "Available tomorrow",
       education: "Specialized in Krishnamurti Paddhati",
-      location: "Nepalgunj, Nepal",
+      location: "Dallas, Texas, USA",
       experience: "11 years in KP system astrology",
     },
     {
       id: 10,
-      name: "Sushila Gurung",
+      name: "Dilliram Adhikari",
       specialty: "Medical Astrology",
       rating: 4.7,
       reviews: 83,
       image: "/placeholder.svg?height=300&width=300",
       availability: "Available today",
       education: "Ayurvedic Medicine and Medical Astrology",
-      location: "Dhankuta, Nepal",
+      location: "Manassas, VA, USA",
       experience: "13 years in health-related astrological consultation",
     },
     {
       id: 11,
-      name: "Bhim Thapa",
+      name: "Dilliram Upadhya ",
       specialty: "Financial Astrology",
       rating: 4.9,
       reviews: 118,
       image: "/placeholder.svg?height=300&width=300",
       availability: "Available tomorrow",
       education: "Finance and Vedic Astrology",
-      location: "Birgunj, Nepal",
+      location: "New Jersey, NJ, USA",
       experience: "15 years in business and financial astrology",
     },
     {
       id: 12,
-      name: "Gita Neupane",
+      name: "Dinesh Saatyal",
       specialty: "Relationship Counseling",
       rating: 4.8,
       reviews: 97,
       image: "/placeholder.svg?height=300&width=300",
       availability: "Available today",
       education: "Psychology and Vedic Astrology",
-      location: "Itahari, Nepal",
+      location: "Baltimore, MD, USA",
       experience: "9 years in relationship and marriage counseling",
     },
     {
       id: 13,
-      name: "Nabin Karki",
+      name: "DineshChandra Khanal",
       specialty: "Career Guidance",
       rating: 4.7,
       reviews: 86,
       image: "/placeholder.svg?height=300&width=300",
       availability: "Available tomorrow",
       education: "Career Counseling and Jyotish",
-      location: "Janakpur, Nepal",
+      location: "Chantilly, VA, USA",
       experience: "12 years in career and educational guidance",
     },
     {
       id: 14,
-      name: "Parbati Shrestha",
+      name: "Jiban Baral",
       specialty: "Gemstone Consultation",
       rating: 4.9,
       reviews: 110,
       image: "/placeholder.svg?height=300&width=300",
       availability: "Available today",
       education: "Gemology and Vedic Astrology",
-      location: "Hetauda, Nepal",
+      location: "Denver, CO, USA",
       experience: "14 years in gemstone recommendation",
     },
     {
       id: 15,
-      name: "Ramesh Paudel",
+      name: "Durga Khatiwoda",
       specialty: "Puja & Rituals",
       rating: 4.8,
       reviews: 94,
       image: "/placeholder.svg?height=300&width=300",
       availability: "Available tomorrow",
       education: "Sanskrit and Vedic Rituals",
-      location: "Gorkha, Nepal",
+      location: "Centreville, VA, USA",
       experience: "17 years in conducting Vedic rituals",
     },
     {
       id: 16,
-      name: "Sabita Tamang",
+      name: "Khilraj Pandit",
       specialty: "Past Life Reading",
       rating: 4.7,
       reviews: 82,
       image: "/placeholder.svg?height=300&width=300",
       availability: "Available today",
       education: "Spiritual Sciences and Regression Therapy",
-      location: "Ilam, Nepal",
+      location: "Ballisville, MD, USA",
       experience: "10 years in past life regression and analysis",
     },
     {
       id: 17,
-      name: "Tek Bahadur",
+      name: "Khimananda Acharya",
       specialty: "Prashna Kundali",
       rating: 4.9,
       reviews: 115,
       image: "/placeholder.svg?height=300&width=300",
       availability: "Available tomorrow",
       education: "Expert in Horary Astrology",
-      location: "Dhangadhi, Nepal",
+      location: "Falls church, VA, USA",
       experience: "19 years in answering specific questions through astrology",
     },
     {
       id: 18,
-      name: "Uma Devi",
+      name: "Padmalal Dhakal ",
       specialty: "Spiritual Healing",
       rating: 4.8,
       reviews: 98,
       image: "/placeholder.svg?height=300&width=300",
       availability: "Available today",
       education: "Reiki Master and Vedic Astrologer",
-      location: "Bhairahawa, Nepal",
+      location: "Luisville, KY, USA",
       experience: "15 years in energy healing and spiritual guidance",
     },
     {
       id: 19,
-      name: "Vishnu Pandey",
+      name: "Padmanav Joshi",
       specialty: "Muhurta Selection",
       rating: 4.7,
       reviews: 87,
       image: "/placeholder.svg?height=300&width=300",
       availability: "Available tomorrow",
       education: "Specialized in Electional Astrology",
-      location: "Mahendranagar, Nepal",
+      location: "Baltimore, MD, USA",
       experience: "16 years in selecting auspicious timings",
     },
     {
       id: 20,
-      name: "Yamuna Acharya",
+      name: "Purusottam Regmi",
       specialty: "Children's Horoscope",
       rating: 4.9,
       reviews: 108,
       image: "/placeholder.svg?height=300&width=300",
       availability: "Available today",
       education: "Child Psychology and Vedic Astrology",
-      location: "Damak, Nepal",
+      location: "Manassas, VA, USA",
       experience: "11 years in children's horoscope analysis",
     },
   ]
@@ -353,7 +377,7 @@ export default function AstrologerBooking() {
     {
       id: 1,
       name: "Kundali Milan",
-      duration: "45 min",
+      duration: "1 hr.",
       price: "$51",
       icon: <Star className="h-5 w-5" />,
       description:
@@ -362,7 +386,7 @@ export default function AstrologerBooking() {
     {
       id: 2,
       name: "Graha Nakshtra Analysis",
-      duration: "30 min",
+      duration: "1 hr",
       price: "$51",
       icon: <Sparkles className="h-5 w-5" />,
       description:
@@ -371,7 +395,7 @@ export default function AstrologerBooking() {
     {
       id: 3,
       name: "Compatibility Analysis",
-      duration: "30 min",
+      duration: "1 hr",
       price: "$51",
       icon: <Moon className="h-5 w-5" />,
       description:
@@ -380,7 +404,7 @@ export default function AstrologerBooking() {
     {
       id: 4,
       name: "Future Predictions",
-      duration: "30 min",
+      duration: "1 hr",
       price: "$51",
       icon: <Sun className="h-5 w-5" />,
       description:
@@ -389,7 +413,7 @@ export default function AstrologerBooking() {
     {
       id: 5,
       name: "Spiritual Guidance",
-      duration: "30 min",
+      duration: "1 hr",
       price: "$51",
       icon: <MessageCircle className="h-5 w-5" />,
       description:
@@ -398,7 +422,7 @@ export default function AstrologerBooking() {
     {
       id: 6,
       name: "Career Consultation",
-      duration: "45 min",
+      duration: "1 hr",
       price: "$60",
       icon: <Briefcase className="h-5 w-5" />,
       description:
@@ -407,7 +431,7 @@ export default function AstrologerBooking() {
     {
       id: 7,
       name: "Vastu Consultation",
-      duration: "60 min",
+      duration: "1 hr",
       price: "$75",
       icon: <MapPin className="h-5 w-5" />,
       description:
@@ -416,7 +440,7 @@ export default function AstrologerBooking() {
     {
       id: 8,
       name: "Gemstone Recommendation",
-      duration: "30 min",
+      duration: "1 hr",
       price: "$45",
       icon: <Sparkles className="h-5 w-5" />,
       description:
@@ -425,7 +449,7 @@ export default function AstrologerBooking() {
     {
       id: 9,
       name: "Annual Horoscope Reading",
-      duration: "60 min",
+      duration: "1 hr",
       price: "$80",
       icon: <BookOpen className="h-5 w-5" />,
       description:
@@ -434,11 +458,30 @@ export default function AstrologerBooking() {
     {
       id: 10,
       name: "Remedial Measures",
-      duration: "45 min",
+      duration: "1 hr",
       price: "$65",
       icon: <Moon className="h-5 w-5" />,
       description:
         "Customized remedies to address specific problems identified in your birth chart. May include mantras, rituals, gemstones, donations, or lifestyle adjustments.",
+    },
+    {
+      id: 11,
+      name: "Pooja Services",
+      duration: "Packaged System",
+      price: "$151 to $251",
+      icon: <Moon className="h-5 w-5" />,
+      description: (
+        <div>
+          <p>We provide these kind of services:</p>
+          <ol>
+            {poojaTypes.map((type, index) => (
+              <li key={index}>
+                {index + 1}. {type.name} - ${type.price}
+              </li>
+            ))}
+          </ol>
+        </div>
+      ),
     },
   ]
 
@@ -455,7 +498,10 @@ export default function AstrologerBooking() {
   // Filter services based on search query
   const filteredServices = services.filter((service) => {
     const searchQuery = serviceSearchQuery.toLowerCase()
-    return service.name.toLowerCase().includes(searchQuery) || service.description.toLowerCase().includes(searchQuery)
+    return (
+      service.name.toLowerCase().includes(searchQuery) ||
+      (typeof service.description === "string" && service.description.toLowerCase().includes(searchQuery))
+    )
   })
 
   const timeSlots = ["9:00 AM", "10:00 AM", "11:00 AM", "1:00 PM", "2:00 PM", "3:00 PM", "4:00 PM", "5:00 PM"]
@@ -662,15 +708,15 @@ export default function AstrologerBooking() {
                                 <ul className="space-y-1 text-sm text-black font-medium">
                                   <li className="flex items-center gap-2">
                                     <Star className="h-4 w-4" />
-                                    <span>Natal Chart Reading</span>
+                                    <span>Astrology Service</span>
                                   </li>
                                   <li className="flex items-center gap-2">
                                     <Sparkles className="h-4 w-4" />
-                                    <span>Tarot Reading</span>
+                                    <span>Kundali Matching</span>
                                   </li>
                                   <li className="flex items-center gap-2">
                                     <Moon className="h-4 w-4" />
-                                    <span>Compatibility Analysis</span>
+                                    <span>Vastu Service</span>
                                   </li>
                                 </ul>
                               </div>
@@ -903,6 +949,29 @@ export default function AstrologerBooking() {
                       ))}
                     </SelectContent>
                   </Select>
+                  {selectedService === "11" && (
+                    <div className="mt-4">
+                      <Label htmlFor="poojaType" className="text-black font-bold">
+                        Select Pooja Type
+                      </Label>
+                      {/* Update the Select component for pooja types to show both name and price */}
+                      <Select value={selectedPoojaType} onValueChange={setSelectedPoojaType}>
+                        <SelectTrigger
+                          id="poojaType"
+                          className="bg-red-900 border-red-800 text-white text-base font-bold mt-2"
+                        >
+                          <SelectValue placeholder="Select a pooja type" />
+                        </SelectTrigger>
+                        <SelectContent className="bg-white border-red-200 text-black max-h-60 overflow-y-auto">
+                          {poojaTypes.map((type, index) => (
+                            <SelectItem key={index} value={type.name}>
+                              {type.name} - ${type.price}
+                            </SelectItem>
+                          ))}
+                        </SelectContent>
+                      </Select>
+                    </div>
+                  )}
                 </CardContent>
               </Card>
 
@@ -1023,6 +1092,7 @@ Hi, I'd like to book an astrology session with the following details:
 
 Astrologer: ${astrologer}
 Service: ${service}
+${selectedService === "11" ? `Pooja Type: ${selectedPoojaType || "Not selected"}${selectedPoojaType ? ` - $${poojaTypes.find((p) => p.name === selectedPoojaType)?.price || ""}` : ""}` : ""}
 Date: ${formattedDate}
 Time: ${selectedTime || "Not selected"}
 Name: ${userName || "Not provided"}

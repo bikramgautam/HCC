@@ -2157,13 +2157,13 @@ For a detailed consultation with our astrologer, please contact us to schedule y
         {/* FAQ Section */}
         <div className="mt-20 max-w-5xl mx-auto">
           <div className="text-center mb-10">
-            <h2 className="text-3xl font-bold text-[#C13E10] mb-4">Frequently Asked Questions</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
+            <h2 className="text-3xl font-bold text-[#C13E10] mb-4 px-4">Frequently Asked Questions</h2>
+            <p className="text-gray-600 max-w-2xl mx-auto px-4">
               Find answers to common questions about Kundali Milan and Vedic astrology compatibility.
             </p>
           </div>
                 {/*Change from here */}
-                <Accordion type="single" collapsible className="w-full px-3" // px-3 = 0.75rem left and right padding
+                <Accordion type="single" collapsible className="w-full px-4" // px-3 = 0.75rem left and right padding
 >
             <AccordionItem value="item-1">
               <AccordionTrigger className="text-[#C13E10] hover:text-[#A32F00] text-justify">
