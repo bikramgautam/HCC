@@ -144,7 +144,7 @@ export default function Footer() {
       {/* Lower section with theme color background */}
       <div className="bg-[#FB541C] py-4 text-white text-center">
         <div className="container mx-auto px-4">
-          <p>&copy; {new Date().getFullYear()} Company Name. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Hindu Cultural Center. All rights reserved.</p>
         </div>
       </div>
     </footer>
